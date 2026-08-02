@@ -1,0 +1,35 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Arial, sans-serif; }
+body { background:#f4f1ea; color:#2b2b26; }
+header { text-align:center; padding:20px 15px 10px; }
+header h1 { font-size:24px; color:#1b4332; }
+header p { color:#7a7a6e; font-size:14px; margin-top:4px; }
+
+.layout { display:flex; flex-wrap:wrap; gap:20px; max-width:1100px; margin:20px auto; padding:0 15px; }
+.form-panel, .preview-panel { flex:1; min-width:320px; }
+
+.form-panel { background:#fffdf9; border-radius:10px; padding:20px; box-shadow:0 2px 12px rgba(27,67,50,0.08); }
+.form-panel label { display:block; font-size:12px; color:#7a7a6e; font-weight:600; margin:10px 0 4px; }
+.form-panel input, .form-panel textarea { width:100%; padding:8px 10px; border:1px solid #e0dcd0; border-radius:6px; font-size:14px; background:#fbfaf6; color:#2b2b26; }
+.form-panel input:focus, .form-panel textarea:focus { outline:none; border-color:#40916c; background:#fff; }
+.form-panel textarea { resize:vertical; min-height:60px; }
+
+.preview-panel { background:#fffdf9; border-radius:10px; padding:35px; min-height:500px; box-shadow:0 2px 12px rgba(27,67,50,0.08); border-top:5px solid #40916c; }
+#pName { font-size:27px; font-weight:700; color:#1b4332; }
+#pTitle { color:#40916c; font-size:15px; margin-bottom:10px; font-weight:600; }
+.contact { font-size:13px; color:#7a7a6e; margin-bottom:15px; }
+.section-title { font-size:12px; text-transform:uppercase; letter-spacing:1.5px; color:#1b4332; font-weight:700; border-bottom:2px solid #95d5b2; padding-bottom:4px; margin:16px 0 8px; display:inline-block; }
+#pSummary, #pExperience, #pEducation { font-size:14px; color:#3d3d34; white-space:pre-line; line-height:1.6; }
+.skills-list { display:flex; flex-wrap:wrap; gap:6px; }
+.skill-tag { background:#d8f3dc; color:#1b4332; padding:4px 12px; border-radius:4px; font-size:12px; font-weight:600; }
+
+#downloadBtn { margin-top:25px; width:100%; padding:12px; border:none; border-radius:6px; background:#40916c; color:#fff; font-size:14px; font-weight:700; cursor:pointer; }
+#downloadBtn:hover { background:#2d6a4f; }
+
+@media print {
+  header, .form-panel, #downloadBtn { display:none; }
+  body { background:#fff; }
+  .layout { margin:0; padding:0; max-width:100%; }
+  .preview-panel { box-shadow:none; border-top:none; padding:0; }
+}
+
+@media (max-width:700px) { .layout { flex-direction:column; } }

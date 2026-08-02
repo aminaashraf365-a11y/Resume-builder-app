@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1> Resume Builder</h1>
+  <p>Fill the form — your resume updates live</p>
+</header>
+
+<div class="layout">
+  <div class="form-panel">
+    <label>Full Name</label>
+    <input id="name" placeholder="Anyone">
+
+    <label>Job Title</label>
+    <input id="title" placeholder="title">
+
+    <label>Email</label>
+    <input id="email" placeholder="amina@email.com">
+
+    <label>Phone</label>
+    <input id="phone" placeholder="+92 000 0000000000">
+
+    <label>Summary</label>
+    <textarea id="summary" placeholder="A short paragraph about yourself..."></textarea>
+
+    <label>Skills (comma separated)</label>
+    <input id="skills" placeholder="HTML, CSS, JavaScript">
+
+    <label>Experience</label>
+    <textarea id="experience" placeholder="Role — Company (Year)&#10;Brief description..."></textarea>
+
+    <label>Education</label>
+    <textarea id="education" placeholder="Degree — Institute (Year)"></textarea>
+  </div>
+
+  <div class="preview-panel">
+    <div id="pName">Your Name</div>
+    <div id="pTitle">Your Job Title</div>
+    <div class="contact" id="pContact">email@example.com · +92 000 0000000</div>
+
+    <div class="section-title">Summary</div>
+    <div id="pSummary">Your summary will appear here...</div>
+
+    <div class="section-title">Skills</div>
+    <div class="skills-list" id="pSkills"></div>
+
+    <div class="section-title">Experience</div>
+    <div id="pExperience">Your experience will appear here...</div>
+
+    <div class="section-title">Education</div>
+    <div id="pEducation">Your education will appear here...</div>
+
+    <button id="downloadBtn">⬇ Download Resume</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
